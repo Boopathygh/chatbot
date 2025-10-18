@@ -1,0 +1,65 @@
+Title: Basic Medical Reference Book
+
+1. Common Diseases and Their Symptoms
+----------------------------------------------------
+- Fever: High body temperature, sweating, weakness, and chills.
+- Common Cold: Runny nose, sore throat, sneezing, mild fever.
+- Diabetes: Frequent urination, excessive thirst, blurred vision, fatigue.
+- Hypertension: Headache, dizziness, shortness of breath, sometimes no symptoms.
+- Asthma: Wheezing, coughing, chest tightness, difficulty breathing.
+
+2. First Aid and Emergency Care
+----------------------------------------------------
+- Minor Cuts: Clean the wound with water and apply antiseptic.
+- Burns: Cool the area with running water for 10 minutes; do not apply ice.
+- Fractures: Immobilize the affected area and seek medical help.
+- Choking: Perform the Heimlich maneuver to clear the airway.
+- Snake Bite: Keep the person calm and immobile; do not cut or suck the wound.
+
+3. Nutrition and Healthy Living
+----------------------------------------------------
+- A balanced diet includes carbohydrates, proteins, fats, vitamins, and minerals.
+- Drink at least 2 liters of water per day.
+- Avoid excessive sugar and processed foods.
+- Exercise at least 30 minutes a day.
+- Get 7–8 hours of sleep daily.
+
+4. Common Medications and Uses
+----------------------------------------------------
+- Paracetamol: Used for fever and mild pain relief.
+- Ibuprofen: Anti-inflammatory and pain relief.
+- Amoxicillin: Antibiotic for bacterial infections.
+- Antihistamines: Used for allergies and itching.
+- ORS (Oral Rehydration Solution): Used to prevent dehydration during diarrhea.
+
+5. Preventive Healthcare
+----------------------------------------------------
+- Wash hands regularly to prevent infections.
+- Maintain personal hygiene and clean surroundings.
+- Vaccinations protect against many infectious diseases.
+- Regular health check-ups help detect problems early.
+
+6. Mental Health and Wellbeing
+----------------------------------------------------
+- Stress can affect both mind and body; practice relaxation techniques.
+- Talk to a counselor or friend when feeling depressed or anxious.
+- Maintain social connections and healthy routines.
+- Avoid alcohol, smoking, and drugs for mental stability.
+
+7. Child and Maternal Care
+----------------------------------------------------
+- Newborns need exclusive breastfeeding for 6 months.
+- Pregnant women should take iron and folic acid supplements.
+- Ensure vaccinations for all children as per the schedule.
+- Maintain proper hygiene to prevent infections in infants.
+
+8. Infectious Diseases and Prevention
+----------------------------------------------------
+- COVID-19: Wear masks, sanitize hands, and get vaccinated.
+- Malaria: Use mosquito nets and avoid stagnant water.
+- Tuberculosis: Persistent cough for more than 2 weeks needs medical attention.
+- Hepatitis B: Spread through infected blood; vaccination is available.
+
+End of Document
+----------------------------------------------------
+This medical guide is for educational purposes only and does not replace professional medical advice. Always consult a healthcare provider for diagnosis and treatment.
