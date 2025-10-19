@@ -3,7 +3,7 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain.chains.retrieval import create_retrieval_chain
 from langchain.chains.combine_documents import create_stuff_documents_chain
 from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
-from langchain_community.document_loaders import TextLoader
+from langchain_community.document_loaders import PyPDFLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_community.vectorstores import FAISS
@@ -20,7 +20,7 @@ if not GOOGLE_API_KEY:
     raise ValueError("❌ GOOGLE_API_KEY not found in .env file")
 
 # Configuration
-DOCUMENT_PATH = "Medical_book.txt"
+DOCUMENT_PATH = "ilk.pdf"
 VECTORSTORE_PATH = "vectorstore_cache"
 CHUNK_SIZE = 500
 CHUNK_OVERLAP = 50
@@ -40,10 +40,10 @@ Do NOT answer the question, just reformulate it if needed and otherwise return i
 
 
 def load_text_file(path):
-    """Load local text file"""
+    """Load PDF file"""
     if not Path(path).exists():
         raise FileNotFoundError(f"❌ File not found: {path}")
-    loader = TextLoader(path)
+    loader = PyPDFLoader(path)
     return loader.load()
 
 
